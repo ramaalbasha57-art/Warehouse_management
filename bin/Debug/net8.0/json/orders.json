@@ -1,0 +1,54 @@
+[
+  {
+    "Id": 1,
+    "Date": "2026-01-06T17:04:53.564459+03:00",
+    "Items": [
+      {
+        "ProductId": 1,
+        "ProductName": "milk",
+        "Price": 50,
+        "Quantity": 50,
+        "Total": 2500
+      }
+    ],
+    "TotalAmount": 2500,
+    "CustomerName": "nibras "
+  },
+  {
+    "Id": 2,
+    "Date": "2026-01-07T17:42:26.0656288+03:00",
+    "Items": [
+      {
+        "ProductId": 1,
+        "ProductName": "milk",
+        "Price": 50,
+        "Quantity": 60,
+        "Total": 3000
+      },
+      {
+        "ProductId": 2,
+        "ProductName": "water",
+        "Price": 10,
+        "Quantity": 30,
+        "Total": 300
+      }
+    ],
+    "TotalAmount": 3300,
+    "CustomerName": "nibras 2 "
+  },
+  {
+    "Id": 3,
+    "Date": "2026-01-07T17:42:59.8158478+03:00",
+    "Items": [
+      {
+        "ProductId": 1,
+        "ProductName": "milk",
+        "Price": 50,
+        "Quantity": 100,
+        "Total": 5000
+      }
+    ],
+    "TotalAmount": 5000,
+    "CustomerName": "nibras 3"
+  }
+]

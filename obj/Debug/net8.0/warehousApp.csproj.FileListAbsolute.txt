@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\warehousApp\warehousApp\bin\Debug\net8.0\warehousApp.exe
+C:\Users\HP\source\repos\warehousApp\warehousApp\bin\Debug\net8.0\warehousApp.deps.json
+C:\Users\HP\source\repos\warehousApp\warehousApp\bin\Debug\net8.0\warehousApp.runtimeconfig.json
+C:\Users\HP\source\repos\warehousApp\warehousApp\bin\Debug\net8.0\warehousApp.dll
+C:\Users\HP\source\repos\warehousApp\warehousApp\bin\Debug\net8.0\warehousApp.pdb
+C:\Users\HP\source\repos\warehousApp\warehousApp\bin\Debug\net8.0\Spectre.Console.dll
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.AssemblyInfo.cs
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehous.7549DEAB.Up2Date
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.dll
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\refint\warehousApp.dll
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.pdb
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\warehousApp.genruntimeconfig.cache
+C:\Users\HP\source\repos\warehousApp\warehousApp\obj\Debug\net8.0\ref\warehousApp.dll
